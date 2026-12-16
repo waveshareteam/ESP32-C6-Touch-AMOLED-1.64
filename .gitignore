@@ -1,0 +1,6 @@
+/examples/esp-idf/*/build/
+/examples/esp-idf/*/managed_components/
+/examples/esp-idf/*/sdkconfig.old
+/examples/factory/build/
+/examples/factory/managed_components/
+/examples/factory/sdkconfig.old
