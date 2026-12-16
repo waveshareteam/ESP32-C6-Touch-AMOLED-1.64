@@ -1,0 +1,26 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "C:/esp/v5.5.4/esp-idf",
+  "idf.toolsPathWin": "${env:USERPROFILE}/.espressif",
+  "idf.pythonInstallPath": "${env:USERPROFILE}/.espressif/tools/idf-python/3.11.2/python.exe",
+  "MicroPython.executeButton": [
+    {
+      "text": "▶",
+      "tooltip": "运行",
+      "alignment": "left",
+      "command": "extension.executeFile",
+      "priority": 3.5
+    }
+  ],
+  "MicroPython.syncButton": [
+    {
+      "text": "$(sync)",
+      "tooltip": "同步",
+      "alignment": "left",
+      "command": "extension.execute",
+      "priority": 4
+    }
+  ],
+  "idf.portWin": "COM121",
+  "idf.flashType": "UART"
+}

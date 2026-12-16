@@ -1,0 +1,9 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "C:/esp/v5.5.4/esp-idf",
+  "idf.toolsPathWin": "${env:USERPROFILE}/.espressif",
+  "idf.pythonInstallPath": "${env:USERPROFILE}/.espressif/tools/idf-python/3.11.2/python.exe",
+  "idf.currentSetup": "C:/EspressifV5.5.4/Espressif/frameworks/esp-idf-v5.5.4/",
+  "idf.port": "COM47",
+  "idf.flashType": "UART"
+}

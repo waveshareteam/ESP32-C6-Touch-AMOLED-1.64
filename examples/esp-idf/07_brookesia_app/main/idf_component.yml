@@ -1,0 +1,5 @@
+## IDF Component Manager Manifest File
+dependencies:
+  idf: "==5.5.4"
+  espressif/gmf_io:
+    override_path: ../../../factory/components/espressif__gmf_io
