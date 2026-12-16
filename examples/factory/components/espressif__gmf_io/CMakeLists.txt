@@ -12,7 +12,7 @@ list(APPEND io_srcs "esp_gmf_io_file.c" "esp_gmf_io_embed_flash.c" "esp_gmf_io_i
 if(index EQUAL -1)
     set(io_inc "")
 else()
-    if(NOT CMAKE_BUILD_EARLY_EXPANSION)
+    if(COMMAND idf_build_set_property AND NOT CMAKE_BUILD_EARLY_EXPANSION)
         idf_build_set_property(COMPILE_DEFINITIONS USE_ESP_GMF_ESP_CODEC_DEV_IO APPEND)
     endif()
     message(STATUS "The esp_codec_dev is installed")

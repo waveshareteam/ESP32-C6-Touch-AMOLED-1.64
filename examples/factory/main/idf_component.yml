@@ -2,4 +2,5 @@
 dependencies:
   brookesia_core:
     version: '*'
-
+  espressif/gmf_io:
+    override_path: ../components/espressif__gmf_io
