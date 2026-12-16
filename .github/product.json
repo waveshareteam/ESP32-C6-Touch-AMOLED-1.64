@@ -6,7 +6,7 @@
   "target": "esp32c6",
   "esp_idf": {
     "versions": [
-      "v5.5.2"
+      "v5.5.4"
     ]
   },
   "arduino": {
